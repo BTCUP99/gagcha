@@ -52,7 +52,7 @@
 | `adaptations` | 不同主体的演法，避免把人的手脚机械套到宠物或物件上 |
 | `timing` | 各关键姿势的 `holds_ms`、`loop` 和节奏说明 `note` |
 
-用 `python skills/gagcha/scripts/action.py --list-templates` 查看列表，用 `--template snap-freeze` 展开。新增模板后运行 `--check` 与图鉴生成脚本。不要为了收录一个模板先批量生成媒体。
+用 `python3 skills/gagcha/scripts/action.py --list-templates` 查看列表，用 `--template snap-freeze` 展开。新增模板后运行 `--check` 与图鉴生成脚本。不要为了收录一个模板先批量生成媒体。
 
 ## 添加风格、表情包和热梗
 
@@ -75,10 +75,10 @@
 在项目根目录运行：
 
 ```sh
-python skills/gagcha/scripts/action.py --check
-python tools/build_catalog.py
-python -m unittest discover -s tests
-python tools/benchmark.py   # 查看命中率和未命中的词
+python3 skills/gagcha/scripts/action.py --check
+python3 tools/build_catalog.py
+python3 -m unittest discover -s tests
+python3 tools/benchmark.py   # 查看命中率和未命中的词
 ```
 
 `CATALOG.md` 由脚本生成，不要手动修改。持续集成会检查它是否最新，并运行以上测试。这些是代码与数据贡献的检查，不是要求每次制作 GIF 都运行测试、生成联系表或反复返修。
@@ -94,7 +94,7 @@ python tools/benchmark.py   # 查看命中率和未命中的词
 ```sh
 git clone https://github.com/BTCUP99/gagcha.git
 cd gagcha
-python -m pip install -r skills/gagcha/requirements.txt
+python3 -m pip install -r skills/gagcha/requirements.txt
 mkdir -p ~/.agents/skills
 ln -s "$PWD/skills/gagcha" ~/.agents/skills/gagcha
 ```
