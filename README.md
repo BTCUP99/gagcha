@@ -81,7 +81,7 @@
 | [风格](CATALOG.md#风格库) | 见图鉴 | 从沙雕手绘、像素、黏土到照片抠图、丑萌和混搭 |
 | [动作模板](CATALOG.md#动作模板) | 见图鉴 | 复用姿势与节奏骨架，替换角色、道具、语气和画风 |
 | [成套表情包](CATALOG.md#成套表情包) | 20 | 回消息、打工人、发疯、陪伴，以及圣诞、跨年和春节的节日包 |
-| [热梗层](CATALOG.md#trends) | 28 | 说法与动作的对应表，标注收录日期，方便更新 |
+| [热梗层](CATALOG.md#trends) | 30 | 说法与动作的对应表，标注收录日期，方便更新 |
 | 工具 | 6 | 动作检索与导演说明、帧表合成与轻动、成片检查、中文叠字、拆帧、编码 |
 
 ## 需求怎样展开
@@ -130,7 +130,7 @@
 ```sh
 git clone https://github.com/BTCUP99/gagcha.git
 cd gagcha
-python -m pip install -r skills/gagcha/requirements.txt
+python3 -m pip install -r skills/gagcha/requirements.txt
 mkdir -p ~/.agents/skills
 ln -s "$PWD/skills/gagcha" ~/.agents/skills/gagcha
 ```
@@ -155,17 +155,17 @@ ln -s "$PWD/skills/gagcha" ~/.agents/skills/gagcha
 在 `skills/gagcha` 目录下运行：
 
 ```sh
-python scripts/action.py "画大饼" --brief --style doodle-meme --intensity absurd   # 导演说明
-python scripts/action.py "下班" --brief --character "戴墨镜的橘猫"                # 纯文字指定主体
-python scripts/action.py --list-templates                                         # 可复用动作模板
-python scripts/action.py --template snap-freeze --character "戴红围巾的饭团"       # 展开骨架
-python scripts/action.py --pack worker-16 --character "戴红围巾的饭团"             # 包内候选
-python scripts/action.py "我没事" --brief --photo-ref --style doodle-meme           # 原图锁辨识，允许换风格
-python scripts/action.py --gag collapse --audience safe --list                      # 按笑点和关系筛选
-python scripts/action.py "改需求" --to boss --photo-ok                              # 可选自然实拍筛选
-python scripts/build_gif.py sheet 帧表.png 成品.gif --grid 2x2 --key                # 少量关键姿势直接合成
-python scripts/caption_gif.py 成品.gif "我真的会谢" 带字.gif --from-ms 600            # 叠字
-python scripts/inspect_gif.py 带字.gif --json                                      # 用户要求排错时可选
+python3 scripts/action.py "画大饼" --brief --style doodle-meme --intensity absurd   # 导演说明
+python3 scripts/action.py "下班" --brief --character "戴墨镜的橘猫"                # 纯文字指定主体
+python3 scripts/action.py --list-templates                                         # 可复用动作模板
+python3 scripts/action.py --template snap-freeze --character "戴红围巾的饭团"       # 展开骨架
+python3 scripts/action.py --pack worker-16 --character "戴红围巾的饭团"             # 包内候选
+python3 scripts/action.py "我没事" --brief --photo-ref --style doodle-meme           # 原图锁辨识，允许换风格
+python3 scripts/action.py --gag collapse --audience safe --list                      # 按笑点和关系筛选
+python3 scripts/action.py "改需求" --to boss --photo-ok                              # 可选自然实拍筛选
+python3 scripts/build_gif.py sheet 帧表.png 成品.gif --grid 2x2 --key                # 少量关键姿势直接合成
+python3 scripts/caption_gif.py 成品.gif "我真的会谢" 带字.gif --from-ms 600            # 叠字
+python3 scripts/inspect_gif.py 带字.gif --json                                      # 用户要求排错时可选
 ```
 
 `--photo-ok` 只是筛选按自然身体比例可演的动作，不是使用真人参考图的必选项。轻动、联系表和原图对比工具仍可手动使用，但不进入默认的逐款视觉返修流程。

@@ -48,7 +48,7 @@ Nine takes from one AI-generated portrait (not a real person), made by Codex wit
 | [Visual styles](CATALOG.md#风格库) | See catalog | Doodle, pixel, clay, photo cutouts, ugly-cute, mixed media, and more |
 | [Motion templates](CATALOG.md#动作模板) | See catalog | Reusable pose and timing structures with replaceable characters, props, attitudes, and styles |
 | Sticker packs | 20 | Candidate action collections, including Christmas, New Year, and Spring Festival packs |
-| Trend layer | 28 | Slang mapped to actions, dated so it can be updated |
+| Trend layer | 30 | Slang mapped to actions, dated so it can be updated |
 | Tools | 6 | Action search and briefs, sheet assembly and light motion, GIF checks, Chinese captions, sheet splitting, encoding |
 
 The catalog and its aliases are in Chinese, and the skill is written for Chinese chat culture. Most cards are original creative proposals and make no claim about popularity.
@@ -95,7 +95,7 @@ This skill targets Codex. On macOS or Linux:
 ```sh
 git clone https://github.com/BTCUP99/gagcha.git
 cd gagcha
-python -m pip install -r skills/gagcha/requirements.txt
+python3 -m pip install -r skills/gagcha/requirements.txt
 mkdir -p ~/.agents/skills
 ln -s "$PWD/skills/gagcha" ~/.agents/skills/gagcha
 ```
@@ -113,14 +113,14 @@ Just say what you want. Codex uses whatever it currently has, with no setup and 
 From `skills/gagcha`:
 
 ```sh
-python scripts/action.py "画大饼" --brief --style doodle-meme --intensity absurd
-python scripts/action.py "下班" --brief --character "an orange cat wearing sunglasses"
-python scripts/action.py --list-templates
-python scripts/action.py --template snap-freeze --character "a rice ball in a red scarf"
-python scripts/action.py --pack worker-16 --character "a rice ball in a red scarf"
-python scripts/action.py "我没事" --brief --photo-ref --style doodle-meme
-python scripts/caption_gif.py out.gif "我真的会谢" captioned.gif --from-ms 600
-python scripts/inspect_gif.py captioned.gif --json                                  # Optional troubleshooting
+python3 scripts/action.py "画大饼" --brief --style doodle-meme --intensity absurd
+python3 scripts/action.py "下班" --brief --character "an orange cat wearing sunglasses"
+python3 scripts/action.py --list-templates
+python3 scripts/action.py --template snap-freeze --character "a rice ball in a red scarf"
+python3 scripts/action.py --pack worker-16 --character "a rice ball in a red scarf"
+python3 scripts/action.py "我没事" --brief --photo-ref --style doodle-meme
+python3 scripts/caption_gif.py out.gif "我真的会谢" captioned.gif --from-ms 600
+python3 scripts/inspect_gif.py captioned.gif --json                                  # Optional troubleshooting
 ```
 
 The optional `--photo-ok` filter selects actions that can use natural body proportions. It is not a requirement for using a person's reference image and does not lock the visual style. Contact sheets, reference comparisons, and light-motion tools remain available for manual use; they are not a default visual repair loop.

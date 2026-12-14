@@ -17,7 +17,7 @@ metadata:
 ## 开抽前
 
 1. **理解任务。** 区分新创作、局部修改与只讨论；沿用仍适用于本次的主体、文案、数量与限制。从下面三种组织方式里理解用户意图，不要求用户选模式。具体说法和混合情况见 [需求理解](references/requests.md)。
-2. **复用姿势。** `python scripts/action.py --list-templates` 浏览 [姿势动作模板](references/motion-templates.json)，`--template ID` 展开骨架和替换点。可以组合或跳出模板，不机械地每次取同一批。
+2. **复用姿势。** `python3 scripts/action.py --list-templates` 浏览 [姿势动作模板](references/motion-templates.json)，`--template ID` 展开骨架和替换点。可以组合或跳出模板，不机械地每次取同一批。
 3. **准备不同脑回路。** 围绕需求组合主体、动作、笑点、画风与节奏；“欠、癫、土、嘴硬”等口语按 [笑点手册](references/comedy.md) 转成具体表演。允许直观、离谱、实验款共存，不只换材质，也不强制九种不同画风。见 [导演与出片](references/direction.md)。
 4. **需要时才建议玩法。** 用户想先选方向时，建议“冷面写实／丑萌颜艺／土味剪贴”等具体组合。已让你自由发挥时自行开抽，不增加必经确认。不要先做锚点、试样或前三张，再等确认做整组。
 
